@@ -21,9 +21,12 @@ the laugh, 47 characters; (5) a likably lazy voice, not a try-hard quip.
 Selection: 36 candidates were written and scored 0-5 per criterion with
 written notes (see candidates.md); this line tied top at 22/25 and won
 the tie-break as the tightest line with the twist in its final word.
-Originality: checked against the live entries in this competition (all
-submitted artifacts fetched via the make.fun API) and sibling one-liner
-competitions — no other account holds this line.
+Originality: checked against the live entries in this competition (368
+submitted artifacts read via the make.fun API, plus a sweep of all 1,225
+entry titles) and sibling one-liner competitions — no other account holds
+this line. A full 1,225-artifact sweep was blocked by egress-proxy
+degradation; the retry fetch continues in the background and the parent
+re-verifies at submit time.
 """
 
 import os

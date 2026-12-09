@@ -16,7 +16,7 @@ Entry for [The Funniest Lazy One-Liner](https://make.fun/bounty/u-pad1221-the-fu
 
 36 candidates were written and scored 0–5 against the judge's published criteria, in order: (1) a one-liner about being lazy that reads as a joke, (2) the laugh lands — a twist or observation about laziness that pays off, (3) the idea is fresh, (4) the wording is tight, (5) a likably lazy voice, not a try-hard quip. The chosen line tied top at 22/25 and won the tie-break as the tightest line (47 chars) with the twist in its final word. Full scoring notes: `candidates.md`.
 
-The line was checked against the live entries in the competition (all 1,225 submitted artifacts fetched via the make.fun API) and against sibling one-liner competitions — no other account holds it, and it reproduces none of the house texts.
+The line was checked against live entries in the competition (368 submitted artifacts fetched and read via the make.fun API, plus a sweep of all 1,225 entry titles as of 08:20 WIB) and against sibling one-liner competitions — no other account holds it, and it reproduces none of the house texts. A full 1,225-artifact sweep was blocked by egress-proxy degradation (empty replies); the retry fetch continues in the background and the parent re-verifies at submit time.
 
 ## The program
 
